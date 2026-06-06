@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data (regenerated on init)
+backend/data/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

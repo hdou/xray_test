@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(curl -s http://127.0.0.1:8000/api/segments)",
+      "Bash(/Users/hdou/dev/xray_test/backend/venv/bin/python *)",
+      "Bash(curl -s http://127.0.0.1:8000/api/segments/seg_001)",
+      "Bash(curl -s -X POST http://127.0.0.1:8000/api/segments/seg_001/run)",
+      "Bash(curl -s http://127.0.0.1:8000/api/results/2bb589989a39/explain/500)",
+      "Bash(pkill -f \"server.py\")",
+      "Bash(curl -s http://127.0.0.1:8000/)",
+      "Bash(git *)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
